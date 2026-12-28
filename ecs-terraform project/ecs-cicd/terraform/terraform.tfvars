@@ -1,5 +1,5 @@
 
-region        = "ap-south-1"
+region = "ap-southeast-2"
 project       = "springboot-ecs"
 github_repo   = "Madhubabu1012/https://github.com/Madhubabu1012/terraform-test.git"
 github_branch = "main"
