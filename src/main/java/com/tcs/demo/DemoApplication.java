@@ -15,6 +15,6 @@ public class DemoApplication {
 
     @GetMapping("/")
     public String home() {
-        return "Spring Boot on ECS Fargate - Version 1";
+        return "Spring Boot on ECS Fargate - Version 2";
     }
 }
